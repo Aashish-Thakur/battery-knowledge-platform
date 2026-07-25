@@ -1,0 +1,21 @@
+# Generated outputs
+data/processed/*
+
+
+data/processed/papers/*
+
+
+data/processed/datasets/*
+
+
+# Raw research papers
+data/raw/*
+
+data/synthetic/
+
+# Python
+__pycache__/
+*.py[cod]
+
+data/processed/
+*.log
